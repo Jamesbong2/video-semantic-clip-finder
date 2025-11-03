@@ -1,6 +1,12 @@
+
 numpy
 pandas
 opencv-python
 Pillow
 tqdm
+
+# модели
+torch>=2.2
+torchvision>=0.17
+
 open-clip-torch
